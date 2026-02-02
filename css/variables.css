@@ -1,0 +1,10 @@
+:root {
+    --color-primary: #30106b;
+    --color-secondary: #f3d082;
+    --color-white: #ffffff;
+    --color-form-bg: rgba(255, 255, 255, 0.1);
+    --font-main: 'Inter', sans-serif;
+    --br-pill: 100px;
+    --br-card: 20px;
+    --transition: 0.3s ease;
+}
